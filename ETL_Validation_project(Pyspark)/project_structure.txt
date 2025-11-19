@@ -1,0 +1,23 @@
+etl_validation_project/
+│
+├── src/
+│   ├── __init__.py
+│   ├── schemas.py
+│   ├── etl_process.py
+│   └── validators.py
+│
+├── tests/
+│   ├── __init__.py
+│   ├── conftest.py
+│   ├── test_data_validation.py
+│   └── test_etl_process.py
+│
+├── data/
+│   ├── source_data.csv
+│   └── target_data.csv
+│
+├── config/
+│   └── spark_config.py
+│
+├── requirements.txt
+└── README.md
